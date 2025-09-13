@@ -15,4 +15,9 @@ app.use("/api/auth", authRoutes);
 app.use("/api/products", productRoutes);
 app.use("/api/orders", orderRoutes);
 
+app.get("/", (req, res) => {
+  res.send("API Restaurante funcionando");
+});
+
+
 module.exports = app;
